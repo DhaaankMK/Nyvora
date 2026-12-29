@@ -1,0 +1,12 @@
+# dados pessoais e arquivos gerados
+data/saves/
+data/logs/
+data/cache/
+data/update/
+data/SFX/ambientes/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+*.zip

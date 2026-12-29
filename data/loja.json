@@ -1,0 +1,6 @@
+[
+  {"id": "minecraft", "nome": "Minecraft Mobile VR", "thumb": "mmvr.png", "repo": "Minecraft-Mobile-VR", "ext": ".jar",
+   "requisito": "Minecraft Java 1.21.1 + NeoForge", "tags": "minecraft java blocos neoforge"},
+  {"id": "bonelab", "nome": "Bonelab Mobile VR", "thumb": "bmvr.png", "repo": "Bonelab-Mobile-VR", "ext": ".dll",
+   "requisito": "BONELAB + MelonLoader, BoneLib e FlatPlayer", "tags": "bonelab boneworks fisica vr"}
+]
